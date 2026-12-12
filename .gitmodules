@@ -1,3 +1,4 @@
 [submodule "data"]
 	path = data
 	url = https://github.com/xiaoguan-dot/py32-data
+	branch = master
